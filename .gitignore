@@ -1,0 +1,9 @@
+node_modules
+dist
+.mastra
+mastra.db
+mastra.db-*
+.env
+.env.local
+*.pem
+.DS_Store
